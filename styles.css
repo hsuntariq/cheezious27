@@ -1,0 +1,222 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: sans-serif;
+    cursor: url('./skull.jpg'),auto;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+}
+
+.icon {
+  font-size: 2rem;
+}
+
+.left,
+.right {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.cart,
+.login {
+  background-color: #ffcc0d;
+  border-radius: 10px;
+  font-weight: bold;
+  padding: 1rem;
+}
+
+
+.explore{
+    width: 70%;    
+    margin: auto;
+    padding: 2rem;
+}
+
+
+.e-top{
+  
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.e-bottom{
+    margin-top: 2rem;
+    gap: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%;
+    margin: 2rem auto;
+    position: relative;
+}
+
+
+.e-card{
+   border: 2px solid #ffcc0d;
+   border-radius: 10px;
+   overflow: hidden;
+   text-align: center;
+   padding: 1rem;
+}
+
+.icons-explore{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    background-color: white;
+    border-radius: 5px;
+    position: absolute;
+box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;}
+
+.bi-chevron-right{
+    right: -20px;
+}
+.bi-chevron-left{
+    left: -20px;
+}
+
+.icons-explore:hover{
+    background-color: orangered;
+    color: white;
+  
+}
+
+.third{
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+}
+
+.mobile-image{
+ background-image: url('https://cheezious.com/_next/static/media/mobileapp.8251a7bd.svg');
+ height: 60vh;
+ background-repeat: no-repeat;
+ width: 70%;
+ margin: 3rem auto;
+ position: relative;
+ background-size:100% 100% ;
+}
+
+.content{
+ position: absolute;
+ right:10%;
+ top: 50%;
+ 
+}
+
+.content p{
+  margin: 1rem 0;
+}
+
+
+.b-top{
+  display: flex;
+  justify-content: space-between;
+}
+
+
+.blog{
+  width: 70%;
+  margin: auto;
+  padding: 2rem;
+}
+
+.b-bottom{
+  display: flex;
+  justify-content: space-between;
+}
+
+.overlay{
+  background-color: rgba(0, 0, 0,0.7);
+  color: white;
+  position: absolute;
+  bottom: 0;
+  padding: 2rem;
+}
+
+.b-card{
+  position: relative;
+}
+
+.learn-more{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.my-chevron{
+  font-size: 0.7rem;
+  background-color: white;
+  width: 15px;
+  height: 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: black;
+  border-radius: 50%;
+}
+
+.b-bottom{
+  margin-top: 2rem;
+}
+
+.contact{
+  background-image: url('https://cheezious.com/_next/static/media/offer.1a1809b0.svg');
+  height: 80vh;
+  background-size: 100%;
+  background-repeat: no-repeat;
+  position: relative;
+}
+
+
+.form{
+  position: absolute;
+  top: 50%;
+  left: 10%;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.form h2{
+  color: orangered;
+  font-size: 2.4rem;
+  font-weight: lighter;
+}
+.form p{
+
+  font-size: 1.4rem;
+  font-weight: lighter;
+}
+
+.form input{
+  width: 100%;
+  padding: 1rem;
+  border-radius: 10px;
+  border: 1px solid lightgray;
+  outline-width: 0;
+}
+
+.form button{
+  padding: 10px 20px;
+  border-radius: 10px;
+  text-transform: uppercase;
+  background:linear-gradient(to right, yellow,orange);
+  color: black;
+  font-weight: bold;
+  border: none;
+margin-top: 1rem;
+}
